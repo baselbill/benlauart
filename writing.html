@@ -1,11 +1,12 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Writing · Ben Lau</title>
-<meta name="description" content="Essays and academic papers by Ben Lau (Lau Tai-shing) — on beauty, fetish, the inner issues of painting, and letters of recommendation by Knox Martin.">
+<title>Writing &middot; Ben Lau</title>
+<meta name="description" content="Essays, thesis papers, and blog writings by Ben Lau (Lau Tai-shing) -- on beauty, composition, the great masters, and the inner life of painting.">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/blog.css">
 <link rel="icon" href="images/name-stamp.jpg" type="image/jpeg">
 </head>
 <body>
@@ -20,7 +21,6 @@
       <li><a href="statement.html">Statement</a></li>
       <li><a href="gallery.html">Gallery</a></li>
       <li><a href="writing.html" aria-current="page">Writing</a></li>
-      <li><a href="blog/index.html">Blog</a></li>
       <li><a href="resume.html">Résumé</a></li>
       <li><a href="in-memory.html">In Memory</a></li>
     </ul>
@@ -30,15 +30,34 @@
 <main>
   <h1 class="page-title">Writing</h1>
   <p class="page-lede">
-    Essays, academic papers, and letters — Ben&rsquo;s written argument
-    that beauty has a structure, and that structure can be learned.
+    Ben&rsquo;s written argument that beauty has a structure, and that
+    structure can be learned &mdash; from formal essays and MFA thesis
+    papers to a decade of blog posts on the great masters.
   </p>
 
-  <section class="writing-list prose">
+  <section class="writing-filter narrow" aria-label="Filter writing by topic">
+    <p class="filter-label">Filter by topic:</p>
+    <div class="filter-pills" role="group">
+      <button type="button" class="tag-pill is-active" data-tag="all" aria-pressed="true">All <span class="pill-count" data-count-for="all"></span></button>
+      <button type="button" class="tag-pill" data-tag="composition" aria-pressed="false">Composition <span class="pill-count" data-count-for="composition"></span></button>
+      <button type="button" class="tag-pill" data-tag="the-masters" aria-pressed="false">The Masters <span class="pill-count" data-count-for="the-masters"></span></button>
+      <button type="button" class="tag-pill" data-tag="knox-martin" aria-pressed="false">Knox Martin <span class="pill-count" data-count-for="knox-martin"></span></button>
+      <button type="button" class="tag-pill" data-tag="calligraphy-poetry" aria-pressed="false">Calligraphy &amp; Poetry <span class="pill-count" data-count-for="calligraphy-poetry"></span></button>
+      <button type="button" class="tag-pill" data-tag="critique" aria-pressed="false">Critique <span class="pill-count" data-count-for="critique"></span></button>
+      <button type="button" class="tag-pill" data-tag="beauty-and-the-sacred" aria-pressed="false">Beauty &amp; the Sacred <span class="pill-count" data-count-for="beauty-and-the-sacred"></span></button>
+      <button type="button" class="tag-pill" data-tag="own-work" aria-pressed="false">Own Work <span class="pill-count" data-count-for="own-work"></span></button>
+    </div>
+    <p class="filter-empty" hidden>No writing matches that topic.</p>
+  </section>
 
-    <article class="writing-entry">
+  <section id="essays" class="writing-list prose section-essays">
+    <h2 class="section-heading">Featured Essays &amp; Thesis Papers</h2>
+    <p class="section-note">Long-form writing &mdash; Ben&rsquo;s artist&rsquo;s statement, two MFA thesis papers, a close reading of his own print, and his teacher&rsquo;s letters of recommendation.</p>
+
+    <article class="writing-entry filterable" data-tags="calligraphy-poetry composition beauty-and-the-sacred knox-martin own-work">
       <h2><a href="statement.html">Artist&rsquo;s Statement</a></h2>
-      <p class="writing-meta">2005</p>
+      <p class="writing-meta">2005 &middot; <span class="src featured">Essay</span></p>
+      <p class="tag-row" aria-label="Topics"></p>
       <p>
         Ben&rsquo;s own account of his artistic creed: the calligraphic
         line as the building block of painting, the supreme mathematical
@@ -47,52 +66,168 @@
       </p>
     </article>
 
-    <article class="writing-entry">
+    <article class="writing-entry filterable" data-tags="composition beauty-and-the-sacred own-work">
       <h2><a href="on-beauty.html">On Beauty</a></h2>
-      <p class="writing-meta">Spring 2005</p>
+      <p class="writing-meta">Spring 2005 &middot; <span class="src featured">Essay</span></p>
+      <p class="tag-row" aria-label="Topics"></p>
       <p>
         A close reading of <em>My Nefertiti</em> through three stages of
-        its making — tracing the supreme spatial relationships that give
+        its making &mdash; tracing the supreme spatial relationships that give
         rise to visual pleasure, and what it means to look at art
         &ldquo;until it speaks to us in our native tongues.&rdquo;
       </p>
     </article>
 
-    <article class="writing-entry">
+    <article class="writing-entry filterable" data-tags="critique the-masters knox-martin beauty-and-the-sacred">
       <h2><a href="on-fetish.html">Does Fetish Point to the Aesthetic of the Ugly?</a></h2>
-      <p class="writing-meta">MFA Graduate Thesis Paper</p>
+      <p class="writing-meta">MFA Graduate Thesis Paper &middot; <span class="src featured">Thesis</span></p>
+      <p class="tag-row" aria-label="Topics"></p>
       <p>
         A painter&rsquo;s reply to Kant, Freud, Lacan, and the modernist
         critics. Arguing through Picasso&rsquo;s <em>Les Demoiselles
         d&rsquo;Avignon</em>, a Zaire wood carving, and Knox Martin&rsquo;s
-        nudes that beauty is border-blind — and that the supreme
+        nudes that beauty is border-blind &mdash; and that the supreme
         mathematical relationship knows neither geography nor culture.
       </p>
     </article>
 
-    <article class="writing-entry">
+    <article class="writing-entry filterable" data-tags="critique knox-martin composition">
       <h2><a href="interpretation.html">The Inner Issues of Painting vs the Outer, Circumstantial Issues</a></h2>
-      <p class="writing-meta">MFA Thesis Paper</p>
+      <p class="writing-meta">MFA Thesis Paper &middot; <span class="src featured">Thesis</span></p>
+      <p class="tag-row" aria-label="Topics"></p>
       <p>
         On the difference between what a painting is <em>about</em> and
-        what it <em>does</em> — the inner structural life of a composition
+        what it <em>does</em> &mdash; the inner structural life of a composition
         against the outer apparatus of interpretation, fetishism, and
         gender theory, examined through the work of Knox Martin.
       </p>
     </article>
 
-    <article class="writing-entry">
+    <article class="writing-entry filterable" data-tags="knox-martin">
       <h2><a href="testimonials.html">Recommendations by Knox Martin</a></h2>
-      <p class="writing-meta">1976 &middot; 1988 &middot; 2002</p>
+      <p class="writing-meta">1976 &middot; 1988 &middot; 2002 &middot; <span class="src featured">Letters</span></p>
+      <p class="tag-row" aria-label="Topics"></p>
       <p>
         Three letters spanning twenty-six years from the New York master
-        Knox Martin — Ben&rsquo;s teacher, friend, and lifelong champion.
+        Knox Martin &mdash; Ben&rsquo;s teacher, friend, and lifelong champion.
         Culminating in the 1988 declaration:
         &ldquo;Mr. Lau, in my considered opinion, is truly one of the
         greatest artists of our time, unknown, unsung.&rdquo;
       </p>
     </article>
+  </section>
 
+  <section id="blog" class="narrow section-blog">
+    <h2 class="section-heading">Blog Essays, 2006&ndash;2017</h2>
+    <p class="section-note">
+      Eighty-two essays and meditations on art, beauty, and painting,
+      published across two of Ben&rsquo;s blogs &mdash;
+      <em>True Art Blog</em> (2006&ndash;2007) and
+      <em>The Alpha Seer</em> (2008&ndash;2017).
+    </p>
+
+    <ul class="post-list">
+      <li class="year-divider"><span>2006</span></li>
+      <li class="post-item filterable" data-tags="own-work"><time>February 11, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-about.html">About Ben Taishing Lau</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="calligraphy-poetry knox-martin"><time>February 17, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-from-the-same-fountain.html">FROM THE SAME FOUNTAIN</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="calligraphy-poetry knox-martin"><time>February 18, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-from-the-same-fountain-ii.html">FROM THE SAME FOUNTAIN II</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="own-work"><time>February 19, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-my-nefertiti.html">My Nefertiti</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="calligraphy-poetry beauty-and-the-sacred"><time>February 20, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-amazing-statement-by-edgar-allan-poe.html">AMAZING STATEMENT BY EDGAR ALLAN POE !</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="calligraphy-poetry own-work"><time>February 22, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-how-close-calligraphy-is-to-painting.html">How close calligraphy is to painting?</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="knox-martin calligraphy-poetry"><time>February 23, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-23.html">Knox Martin Drawing</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="composition knox-martin"><time>February 23, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-what-is-composition.html">WHAT IS COMPOSITION?</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="critique knox-martin"><time>February 24, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-which-is-the-odd-man-out.html">WHICH IS THE &quot;ODD MAN OUT&quot;?</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="critique beauty-and-the-sacred"><time>February 25, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-one-of-the-rarest-triumphs-in-life-is-to-find-out-that-one-actually-has-eyes.html">ONE OF THE RAREST TRIUMPHS IN LIFE IS TO FIND OUT THAT ONE ACTUALLY HAS EYES.</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="calligraphy-poetry composition"><time>February 26, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-the-rhymes-and-rythmns-in-painting-and-poetry.html">THE RHYMES AND RHYTHMS IN PAINTING AND POETRY</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="calligraphy-poetry beauty-and-the-sacred"><time>February 28, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-what-is-verse.html">WHAT IS VERSE?</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="calligraphy-poetry"><time>February 28, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-dont-laugh-too-soon-the-poet-may-be-laughing-at-you.html">Don&rsquo;t laugh too soon, the poet may be laughing at YOU!</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="knox-martin own-work"><time>March 4, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-pilgrimage-to-the-shrine-of-beauty.html">PILGRIMAGE TO THE SHRINE OF BEAUTY</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="own-work"><time>March 4, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-ben-lau-painter-of-children-animals-and-lovers.html">BEN LAU: PAINTER OF CHILDREN, ANIMALS AND LOVERS</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="knox-martin"><time>March 6, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-knox-martin-gallant-lover-of-woman.html">KNOX MARTIN: GALLANT LOVER OF WOMEN</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="calligraphy-poetry composition"><time>March 11, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-the-rhymes-rhythms-and-meters-in-great-artmathematics.html">THE RHYMES, RHYTHMS AND METERS IN GREAT ART:MATHEMATICS</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="knox-martin calligraphy-poetry"><time>March 12, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-knox-martin-and-his-peerlesstimeless-art.html">KNOX MARTIN AND HIS PEERLESS,TIMELESS ART</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="the-masters critique composition"><time>March 16, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-the-rhymes-rhythms-and-meters-of-three-great-dutch-masters.html">A SATIRE: IS IT BETTER OR WORSE IF YOUR DOCTOR, WHO HAS JUST BEEN EXPOSED AS AN IMPOSTOR, IS NO LONGER SERVING THE MEDICAL NEEDS OF YOUR FAMILY?(THE RHYMES, RHYTHMS AND METERS OF THREE DUTCH MASTERS)</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="the-masters critique composition"><time>March 19, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-the-myth-about-frans-hals.html">THE MYTHS ABOUT FRANS HALS</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="calligraphy-poetry knox-martin"><time>March 25, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-an-erotic-poem-of-wbyeats.html">WHAT ROLE DOES EROTICA PLAY IN THE POETIC PRINCIPLE? (an erotic poem and some engaging artworks)</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="the-masters composition"><time>March 25, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-watteaus-supreme-mathematical-relationships-in-his-compositions.html">WATTEAU&rsquo;S SUPREME MATHEMATICAL RELATIONSHIPS IN HIS COMPOSITIONS</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="the-masters composition"><time>March 25, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-another-watteau-painting.html">ANOTHER WATTEAU PAINTING</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="the-masters composition"><time>March 25, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-jean-auguste-dominique-ingres-mathematical-relationships.html">MATHEMATICAL RELATIONSHIPS</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="the-masters composition"><time>March 25, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-the-rhymes-rhythms-and-meters-of-fabulous-rubens.html">THE RHYMES, RHYTHMS AND METERS OF FABULOUS RUBENS</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="the-masters composition"><time>March 25, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-frans-hals-amazing-supreme-mathematical-relationships-in-his-composition.html">AMAZING SUPREME MATHEMATICAL RELATIONSHIPS IN HIS COMPOSITION</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="the-masters composition"><time>March 25, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-the-greatest-painter-of-all-times-titians-rhymes-rhythms-and-meters-in-his-pristine-compostion.html">THE GREATEST PAINTER OF ALL TIMES: TITIAN&rsquo;S RHYMES, RHYTHMS AND METERS IN HIS PRISTINE COMPOSTION</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="the-masters composition"><time>March 25, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-the-peerless-jan-van-eyck-greatest-master-of-all-timeswizard-of-supreme-mathematical-relationship-inventor-of-european-oil-painting-the-mathematics-in-his-composition.html">THE PEERLESS JAN VAN EYCK, WIZARD OF SUPREME MATHEMATICAL RELATIONSHIP AND THE INVENTOR OF EUROPEAN PAINTING : THE MATHEMATICS IN HIS COMPOSITION</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="the-masters composition"><time>March 28, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-where-did-the-modern-european-masters-get-their-lessons-from.html">WHERE DID THE MODERN EUROPEAN MASTERS GET THEIR LESSONS FROM?</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="knox-martin composition"><time>March 31, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-evaluating-a-masterpiece-of-knox-martin-through-comparision.html">SEXY REDHEAD SIZES UP HER MAN KNOX MARTIN (Evaluating a masterpiece by Knox Martin through comparisions)</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="own-work"><time>April 3, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-first-cyber-art-show-by-ben-lau.html">MASTER BEN LAU&rsquo;S FIRST CYBER SPACE EXHIBITION</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="calligraphy-poetry"><time>April 14, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-two-great-chinese-poets-the-emperor-and-his-prime-minister.html">TWO GREAT CHINESE POETS: THE EMPEROR AND HIS PRIME MINISTER</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="the-masters critique beauty-and-the-sacred"><time>April 22, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-the-other-aspects-in-an-alpha-painting-studying-the-details-metaphors-and-narratives-in-the-famous-velazquez-painting-las-meninas.html">LAS MENINAS BY ALPHA SEER VELAZQUEZ</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="critique knox-martin"><time>September 16, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-308.html">A DEBATE ON ALPHA ART  IV. (a most significant debate of its kind!)</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="critique knox-martin"><time>September 16, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-309.html">A DEBATE ON ALPHA ART III (a most significant debate of its kind!)</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="critique knox-martin"><time>September 16, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-310.html">A DEBATE ON ALPHA ART II (a most significant debate of its kind!)</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="critique knox-martin"><time>September 16, 2006</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-311.html">A DEBATE ON ALPHA ART I (a most significant debate of its kind!)</a><span class="tag-line"></span></li>
+      <li class="year-divider"><span>2007</span></li>
+      <li class="post-item filterable" data-tags="own-work beauty-and-the-sacred"><time>February 18, 2007</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-current-works-by-master-ben-lau-with-an-interview-from-the-past.html">INTERVIEWING MASTER BEN LAU</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="beauty-and-the-sacred critique"><time>March 9, 2007</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-the-sacred-fountain-that-the-soul-drinks-from.html">THE SACRED FOUNTAIN THAT THE SOUL DRINKS FROM</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="own-work knox-martin"><time>April 27, 2007</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-comparing-two-cat-drawings.html">COMPARING TWO CAT DRAWINGS</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="own-work"><time>April 28, 2007</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-a-masterpiece-by-ben-lau-nude-with-cat.html">A MASTERPIECE BY BEN LAU: &quot;NUDE WITH CAT&quot;</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="knox-martin"><time>April 28, 2007</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-a-masterpiece-by-the-great-knox-martin.html">A MASTERPIECE BY THE GREAT KNOX MARTIN</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="own-work critique"><time>April 28, 2007</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-an-ecstatic-way-to-draw-the-bust.html">WHAT AN ECSTATIC WAY TO DRAW THE BUST!</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="own-work calligraphy-poetry"><time>May 17, 2007</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-the-poetry-is-in-the-unspoken.html">THE POETRY IS IN THE UNSPOKEN</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="own-work"><time>May 17, 2007</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-another-million-dollar-job-three-ballerinas.html">A MILLION DOLLAR JOB: THREE BALLERINAS</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="own-work"><time>May 22, 2007</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-mogul-ben-lau.html">MOGUL BEN LAU</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="own-work"><time>June 6, 2007</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-the-role-of-narrative-in-painting.html">THE ROLE OF NARRATIVE IN PAINTING</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="beauty-and-the-sacred own-work"><time>June 10, 2007</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-the-sacred-is-unthinkable.html">THE SACRED IS UNTHINKABLE!</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="own-work composition"><time>June 12, 2007</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-the-mature-bride-is-a-million-dollar-job.html">THE MATURE BRIDE IS A MILLION DOLLAR JOB!</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="critique knox-martin"><time>June 29, 2007</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-the-mcknight-foundation.html">The McKnight Foundation</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="critique own-work"><time>June 29, 2007</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-more-about-the-mcknight-foundation.html">More about the McKnight Foundation</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="knox-martin"><time>June 29, 2007</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-master-knoxs-comment-on-a-young-writers-work.html">Master Knox&rsquo;s Comment on a Young Writer&rsquo;s Work</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="critique own-work"><time>July 5, 2007</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-jb-the-postmodern-art-historian.html">JB: THE POST MODERN ART HISTORIAN</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="critique the-masters"><time>July 8, 2007</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-herd-instinct-i.html">HERD INSTINCT I</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="critique knox-martin"><time>July 9, 2007</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-herd-instinct-ii.html">HERD INSTINCT II (Comparing a million dollar job with a 2 million dollar job)</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="critique the-masters"><time>August 1, 2007</time> <span class="src trueartblog">True Art Blog</span> <a href="blog/tb-herd-instinct-iii.html">HERD INSTINCT III</a><span class="tag-line"></span></li>
+      <li class="year-divider"><span>2008</span></li>
+      <li class="post-item filterable" data-tags="own-work"><time>June 11, 2008</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-about.html">About</a><span class="tag-line"></span></li>
+      <li class="year-divider"><span>2009</span></li>
+      <li class="post-item filterable" data-tags="knox-martin composition"><time>April 21, 2009</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-wahyanonefamily-foundations-latest-endowment-8-fine-prints-from-the-great-knox-martin.html">WAHYANONEFAMILY FOUNDATION&rsquo;S LATEST ENDOWMENT: 8 Fine Prints from the Great Knox Martin</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="knox-martin composition"><time>April 21, 2009</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-wahyanonefamily-foundations-latest-endowment-geometric-ground-plan-and-integrity-in-knox-martins-art.html">WAHYANONEFAMILY FOUNDATION&rsquo;S LATEST ENDOWMENT: Geometric Ground Plan and Integrity in Knox Martin&rsquo;s Art</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="own-work knox-martin"><time>May 5, 2009</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-wahyanonefamily-foundation-understanding-true-art.html">WAHYANONEFAMILY FOUNDATION: understanding true art, . . .</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="composition the-masters"><time>May 10, 2009</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-bw-comparison-of-various-compositions.html">UNDERSTANDING ART THROUGH B&amp;W COMPARISON</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="own-work composition"><time>May 31, 2009</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-nobel-prize-job-drawing-with-geometric-ground-plan.html">NOBEL PRIZE JOB: DRAWING WITH GEOMETRIC GROUND PLAN</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="own-work beauty-and-the-sacred"><time>September 4, 2009</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-httpalphaseerartistsde-where-the-alpha-seer-rules.html">HTTP://ALPHASEER@ARTISTS.DE  where the Alpha Seer rules</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="own-work beauty-and-the-sacred"><time>October 31, 2009</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-340.html">MASTER BEN LAU SAYS:</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="own-work composition"><time>December 19, 2009</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-what-is-a-complete-work-of-art.html">WHAT IS A COMPLETE WORK OF ART?</a><span class="tag-line"></span></li>
+      <li class="year-divider"><span>2010</span></li>
+      <li class="post-item filterable" data-tags="own-work composition"><time>April 5, 2010</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-work-in-progress-vs-work-in-completion.html">WORK IN PROGRESS Vs WORK IN COMPLETION</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="own-work knox-martin"><time>April 22, 2010</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-550.html">Beauty is universal harmony</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="own-work beauty-and-the-sacred"><time>December 6, 2010</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-professor-leander-s-hughes-on-the-alpha-seer.html">PROFESSOR LEANDER S. HUGHES ON THE ALPHA SEER</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="knox-martin the-masters"><time>December 29, 2010</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-delicious-but-difficult-truth.html">DELICIOUS BUT DIFFICULT TRUTH</a><span class="tag-line"></span></li>
+      <li class="year-divider"><span>2011</span></li>
+      <li class="post-item filterable" data-tags="the-masters beauty-and-the-sacred"><time>February 15, 2011</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-the-only-way-to-view-cezannes-painting-at-the-metropolitan-museum-of-art.html">THE ONLY WAY TO VIEW CEZANNE&rsquo;S PAINTING AT THE METROPOLITAN MUSEUM OF ART</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="knox-martin own-work"><time>March 9, 2011</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-the-great-master-httpwwwknoxmartincomin-praise-of-the-alpha-seer-aka-master-ben-lau.html">The Great Master (http://www.knoxmartin.com)In Praise of the Alpha Seer, a.k.a Master Ben Lau</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="own-work knox-martin critique"><time>April 1, 2011</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-what-did-master-ben-lau-aka-the-alpha-seer-do-when-he-went-to-graduate-school.html">WHAT DID MASTER BEN LAU (a.k.a the Alpha Seer) DO WHEN HE WENT TO GRADUATE SCHOOL?</a><span class="tag-line"></span></li>
+      <li class="year-divider"><span>2012</span></li>
+      <li class="post-item filterable" data-tags="composition own-work"><time>June 13, 2012</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-learning-composition-through-comparison.html">LEARNING COMPOSITION THROUGH COMPARISON</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="knox-martin own-work"><time>June 28, 2012</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-1245-2.html">Knox Martin: WOW! (Email to Ben Lau, June 2012)</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="knox-martin critique"><time>November 10, 2012</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-the-alpha-seer-on-an-article-on-she-by-dr-w-fried-phd.html">THE ALPHA SEER ON AN ARTICLE ON &quot;SHE&quot; by Dr. W. Fried Ph.D.</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="critique knox-martin"><time>November 15, 2012</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-the-wah-wah-land-of-dr-w-fried-phd.html">The la-la Land of Dr. W. Fried Ph.D.</a><span class="tag-line"></span></li>
+      <li class="year-divider"><span>2014</span></li>
+      <li class="post-item filterable" data-tags="composition the-masters"><time>November 26, 2014</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-great-composition-versus-lousy-composition.html">GREAT COMPOSITION VERSUS LOUSY COMPOSITION</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="the-masters critique composition"><time>December 7, 2014</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-1654.html">AS CELEBRITIES, ARE THESE PEOPLE AT THE CORE OF ART?</a><span class="tag-line"></span></li>
+      <li class="year-divider"><span>2015</span></li>
+      <li class="post-item filterable" data-tags="own-work knox-martin"><time>January 9, 2015</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-another-masterpiece-by-the-alpha-seer-a-k-a-ben-lau.html">ANOTHER MASTERPIECE BY THE ALPHA SEER A.K.A. BEN LAU</a><span class="tag-line"></span></li>
+      <li class="post-item filterable" data-tags="critique the-masters"><time>June 3, 2015</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-dont-tell-me-you-love-art-professor-2.html">DON&rsquo;T TELL ME YOU LOVE ART, PROFESSOR!</a><span class="tag-line"></span></li>
+      <li class="year-divider"><span>2016</span></li>
+      <li class="post-item filterable" data-tags="the-masters critique"><time>April 2, 2016</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-velazquez-masterpiece-las-meninas.html">VELAZQUEZ&rsquo; MASTERPIECE, LAS MENINAS</a><span class="tag-line"></span></li>
+      <li class="year-divider"><span>2017</span></li>
+      <li class="post-item filterable" data-tags="own-work beauty-and-the-sacred"><time>March 11, 2017</time> <span class="src alphaseer">The Alpha Seer</span> <a href="blog/as-the-subject-matter-of-art-is-art-itself.html">THE SUBJECT MATTER OF ART IS ART ITSELF</a><span class="tag-line"></span></li>
+    </ul>
+
+    <p class="blog-legend">
+      <span class="src trueartblog">True Art Blog</span> 2006&ndash;2007 &ensp;&middot;&ensp;
+      <span class="src alphaseer">The Alpha Seer</span> 2008&ndash;2017
+      &ensp;&middot;&ensp;
+      <span class="src featured">Essay</span> long-form essays &amp; thesis papers
+    </p>
   </section>
 </main>
 
@@ -100,6 +235,114 @@
   <p>The work and writing of Ben Lau &middot; 1948&ndash;2018</p>
   <p>This site is maintained as a memorial. <a href="in-memory.html">In memory &rarr;</a></p>
 </footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var TAG_LABELS = {
+    'composition':           'composition',
+    'the-masters':           'the masters',
+    'knox-martin':           'knox martin',
+    'calligraphy-poetry':    'calligraphy & poetry',
+    'critique':              'critique',
+    'beauty-and-the-sacred': 'beauty & the sacred',
+    'own-work':              'own work'
+  };
+
+  var pills      = Array.prototype.slice.call(document.querySelectorAll('.tag-pill'));
+  var entries    = Array.prototype.slice.call(document.querySelectorAll('.filterable'));
+  var dividers   = Array.prototype.slice.call(document.querySelectorAll('.year-divider'));
+  var sectionEss = document.querySelector('.section-essays');
+  var sectionBlg = document.querySelector('.section-blog');
+  var emptyMsg   = document.querySelector('.filter-empty');
+
+  function tagsOf(el) {
+    return (el.getAttribute('data-tags') || '').trim().split(/\s+/).filter(Boolean);
+  }
+
+  function renderChips() {
+    entries.forEach(function (entry) {
+      var tags = tagsOf(entry);
+      // Featured essays use .tag-row (block); blog list items use .tag-line (inline).
+      var row = entry.querySelector('.tag-row, .tag-line');
+      if (!row) return;
+      row.innerHTML = '';
+      tags.forEach(function (t) {
+        var chip = document.createElement('span');
+        chip.className = entry.classList.contains('post-item') ? 'tag-text' : 'tag-chip';
+        chip.setAttribute('data-tag', t);
+        chip.setAttribute('role', 'button');
+        chip.setAttribute('tabindex', '0');
+        chip.textContent = TAG_LABELS[t] || t;
+        chip.addEventListener('click', function () { applyFilter(t); });
+        chip.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); applyFilter(t); }
+        });
+        row.appendChild(chip);
+      });
+    });
+  }
+
+  function updateCounts() {
+    var counts = { all: entries.length };
+    Object.keys(TAG_LABELS).forEach(function (t) { counts[t] = 0; });
+    entries.forEach(function (entry) {
+      tagsOf(entry).forEach(function (t) {
+        if (counts.hasOwnProperty(t)) counts[t] += 1;
+      });
+    });
+    Object.keys(counts).forEach(function (t) {
+      var el = document.querySelector('[data-count-for="' + t + '"]');
+      if (el) el.textContent = '(' + counts[t] + ')';
+    });
+  }
+
+  function applyFilter(tag) {
+    pills.forEach(function (p) {
+      var on = p.getAttribute('data-tag') === tag;
+      p.classList.toggle('is-active', on);
+      p.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+
+    var visibleCount = 0;
+    entries.forEach(function (entry) {
+      var match = tag === 'all' || tagsOf(entry).indexOf(tag) !== -1;
+      entry.hidden = !match;
+      if (match) visibleCount += 1;
+    });
+
+    // Year dividers: hide if the next visible sibling isn't a post-item before the next divider.
+    dividers.forEach(function (div) {
+      var sib = div.nextElementSibling;
+      var anyVisible = false;
+      while (sib && !sib.classList.contains('year-divider')) {
+        if (sib.classList.contains('post-item') && !sib.hidden) { anyVisible = true; break; }
+        sib = sib.nextElementSibling;
+      }
+      div.hidden = !anyVisible;
+    });
+
+    // Section headings: hide a section if it has no visible filterable children.
+    [sectionEss, sectionBlg].forEach(function (sec) {
+      if (!sec) return;
+      var any = sec.querySelectorAll('.filterable:not([hidden])').length > 0;
+      sec.hidden = !any;
+    });
+
+    if (emptyMsg) emptyMsg.hidden = visibleCount > 0;
+  }
+
+  pills.forEach(function (pill) {
+    pill.addEventListener('click', function () {
+      applyFilter(pill.getAttribute('data-tag'));
+    });
+  });
+
+  renderChips();
+  updateCounts();
+})();
+</script>
 
 </body>
 </html>
