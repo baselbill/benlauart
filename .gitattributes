@@ -1,0 +1,11 @@
+# Normalize line endings for web files
+* text=auto eol=lf
+
+# Binary files — no line-ending conversion
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.gif binary
+*.bmp binary
+*.ico binary
+*.pdf binary

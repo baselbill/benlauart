@@ -1,0 +1,72 @@
+# benlauart.com — .htaccess
+# Restored static site. Drop this at the document root on Apache hosts
+# (DreamHost, etc). It handles three things:
+#   1. Force HTTPS so the cert (once enabled) is always used.
+#   2. Canonicalize the host (no www).  Adjust if you prefer www.
+#   3. 301-redirect every URL of the original 2005 FrontPage site to its
+#      new equivalent, so existing bookmarks, search results, and links
+#      from blogs/reviews keep working.
+
+Options -Indexes
+DirectoryIndex index.html
+
+# ── 1.  Force HTTPS ─────────────────────────────────────────────────────
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# ── 2.  Canonicalize: drop the www. (flip the negation if you prefer www) ─
+RewriteCond %{HTTP_HOST} ^www\.benlauart\.com [NC]
+RewriteRule ^(.*)$ https://benlauart.com/$1 [L,R=301]
+
+# ── 3.  Old → new URL redirects ────────────────────────────────────────
+# Each Redirect 301 below maps an original 2005 URL to its rebuild.
+
+# Home / index variants
+Redirect 301 /index.htm                                                        /
+
+# Pages that simply renamed
+Redirect 301 /artist's_statement.htm                                           /statement.html
+Redirect 301 /on_beauty.htm                                                    /on-beauty.html
+Redirect 301 /About_Fetish.htm                                                 /on-fetish.html
+Redirect 301 /ben's_resume.htm                                                 /resume.html
+Redirect 301 /Interpetation.htm                                                /interpretation.html
+Redirect 301 /Interpretation%20PRINT.htm                                       /interpretation.html
+Redirect 301 /Interpretation PRINT.htm                                         /interpretation.html
+
+# Galleries (old had two pages, new has one)
+Redirect 301 /Gallery%201.htm                                                  /gallery.html
+Redirect 301 /Gallery 1.htm                                                    /gallery.html
+Redirect 301 /Gallery%202.htm                                                  /gallery.html
+Redirect 301 /Gallery 2.htm                                                    /gallery.html
+
+# Recommendations (old had four pages, new has one)
+Redirect 301 /Mr_Martins_Comments.htm                                          /testimonials.html
+Redirect 301 /Mr%20Martins%20recommendation%20.htm                             /testimonials.html
+Redirect 301 /Mr Martins recommendation .htm                                   /testimonials.html
+Redirect 301 /Mr%20Martins_recommendation%202.htm                              /testimonials.html
+Redirect 301 /Mr Martins_recommendation 2.htm                                  /testimonials.html
+Redirect 301 /Mr__Martin's_recommendations_3.htm                               /testimonials.html
+
+# ── 4.  Cache hints ─────────────────────────────────────────────────────
+# Long-cache static assets, short-cache HTML so pages can be updated.
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html             "access plus 5 minutes"
+  ExpiresByType text/css              "access plus 30 days"
+  ExpiresByType image/jpeg            "access plus 30 days"
+  ExpiresByType image/png             "access plus 30 days"
+  ExpiresByType image/gif             "access plus 30 days"
+  ExpiresByType image/x-icon          "access plus 30 days"
+</IfModule>
+
+# ── 5.  Note on old image URLs ─────────────────────────────────────────
+# Old artwork URLs like /images/Five-Horses.jpg, /photogallery/Cat.jpg,
+# /Photogallery%202/MyNefertiti.jpg etc. ARE NOT redirected here.  The
+# recommended deployment is to leave the original FrontPage files in
+# place on the server and upload the new files alongside them — the new
+# site uses /images/artwork/, /images/essays/, /images/letters/ paths
+# that do not collide with the originals' /images/, /photogallery/,
+# /Photogallery 2/ paths.  Old deep links to artwork therefore continue
+# to work as-is, served from the original files.  Only the HTML pages
+# above need redirecting because the rebuilt pages have new filenames.
